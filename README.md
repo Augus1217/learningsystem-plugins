@@ -1,6 +1,6 @@
 # 學習系統插件市集
 
-這是「學習系統 v2」的插件 registry。App 的「插件 → 瀏覽插件」預設讀這份清單，按一下就能安裝程式插件或套用內容包。
+這是「學習系統 v2」的插件 registry。App 原始碼：<https://github.com/Augus1217/learningsystem>。App 的「插件 → 瀏覽插件」預設讀這份清單，按一下就能安裝程式插件或套用內容包。
 
 - Registry：<https://raw.githubusercontent.com/Augus1217/learningsystem-plugins/main/registry.json>
 - App 預設會讀這個網址；讀不到時會退回 App 內建的本機 registry。
